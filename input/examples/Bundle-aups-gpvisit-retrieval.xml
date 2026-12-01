@@ -1928,6 +1928,7 @@
       </code>
       <subject>
         <reference value="urn:uuid:d1122188-f53f-417f-a84f-bc44479baa63"/>
+        <type value="Patient"/>
       </subject>
       <effectiveDateTime value="2025-03-17T08:30:00+10:00"/>
       <issued value="2025-03-18T09:30:00+10:00"/>
