@@ -1,9 +1,9 @@
-### Release TBD
-- Publication date: TBD
-- Publication status: TBD
+### Release 1.1.0-draft
+- Publication date: 2026-12-02
+- Publication status: Draft
 - Based on FHIR version: 4.0.1
 
-This change log documents the significant updates and resolutions implemented from version [1.0.0](https://hl7.org.au/fhir/ps/1.0.0/index.html) to TBD.
+This change log documents the significant updates and resolutions implemented from version [1.0.0](https://hl7.org.au/fhir/ps/1.0.0/index.html) to [1.1.0-draft](https://hl7.org.au/fhir/ps/1.1.0-draft/index.html).
 
 - [AU PS Bundle](StructureDefinition-au-ps-bundle.html):
   - changed Bundle.entry:diagnosticreport.resource profile from DiagnosticReport (IPS) to AU PS DiagnosticReport [AU PS: FHIR-57435](https://jira.hl7.org/browse/FHIR-57435)
