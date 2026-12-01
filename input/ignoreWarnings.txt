@@ -13,6 +13,12 @@ This profile does not comply with claimed profile 'http://hl7.org/fhir/uv/ips/St
 The SNOMED CT code 34481000168108 ('Ventolin') is not a medicinal product (its semantic tag is 'product name'), so it is not a medication
 The SNOMED CT code 3400011000036103 ('Spiriva') is not a medicinal product (its semantic tag is 'product name'), so it is not a medication
 
+# === ERROR 05: INHERITED FROM FHIR TOOLING: The path-image-source IG parameter is not yet included in the published version of the ig-parameters Codes ValueSet published in the FHIR Tooling Extensions IG. These errors are expected until an updated version of the FHIR Tooling Extensions IG is available. See discussion on Zulip: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/IG.20publisher.203.2E0.2E7.3A.20new.20build.20error.
+The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
+The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0), and a code is required from this value set  (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
+The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
+The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0), and a code is required from this value set  (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
+
 # === WARNING 01: These are warnings for publication artefacts not used in HL7 AU specifications at this time and are accepted by the AU FHIR WG. ===
 The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
 An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
@@ -131,6 +137,7 @@ Signature Verification is a work in progress. Feedback welcome at https://chat.f
 
 # === INFORMATION 10: This example demonstrates how to represent missing or supressed data and therefore uses the Data Absent Reason extension as per AU PS rules. The IG Publisher triggers a slicing information message because of this, but the example is intentionally designed to show the correct handling of missing data and does not indicate any issues with the IG. ===
 This element does not match any known slice defined in the profile http://hl7.org.au/fhir/ps/StructureDefinition/au-ps-patient|1.1.0-draft (this may not be a problem, but you should check that it's not intended to match a slice)
+This element does not match any known slice defined in the profile http://hl7.org.au/fhir/ps/StructureDefinition/au-ps-composition|1.1.0-draft (this may not be a problem, but you should check that it's not intended to match a slice)
 
 # === INFORMATION 11: Example intentionally demonstrates inclusion of an allowed value that is not part of the defined slices. ===
 This element does not match any known slice defined in the profile http://hl7.org.au/fhir/ps/StructureDefinition/au-ps-practitionerrole|1.1.0-draft (this may not be a problem, but you should check that it's not intended to match a slice) 
@@ -176,3 +183,7 @@ The resource StructureDefinition/au-ps-procedure could usefully have an OID assi
 The resource StructureDefinition/au-ps-relatedperson could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 The resource StructureDefinition/au-ps-smokingstatus could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 The resource ImplementationGuide/hl7.fhir.au.ps could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+The resource StructureDefinition/au-ps-diagnosticreport could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+# === INFORMATION 16: INHERITED FROM FHIR STANDARD: The terminology binding on the choice element is inherited from FHIR R4 and is only applicable to the CodeableConcept type. The binding has no effect on the Reference type. This message does not indicate an issue with the AU Core profiles. ===
+The Binding on the type slicer MedicationStatement.medication[x] applies to all its slices, but it only makes sense for some of its types, so it has no effect on the slices for Reference
