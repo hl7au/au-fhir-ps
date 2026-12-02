@@ -1,3 +1,15 @@
+<div class="stu-note" markdown="1">
+
+#### AU Patient Summary 1.1.0-draft for Testing
+
+This December 2026 preview snapshot incorporates updates to align with AU Core 3.0.0-preview1. This snapshot supports the HL7 Australia December 2026 Connectathon.
+
+Key updates and changes in this version are shown in the AU Patient Summary [Change Log](changes.html).
+
+Connectathon testing plays a crucial role in the development of AU Patient Summary. It helps to build an AU Patient Summary that is aligned with its intended purpose and is practical, and responsive to the diverse needs of various stakeholders.
+
+</div><!-- stu-note -->
+
 ### Introduction
 AU Patient Summary (AU PS) is provided to support the use of patient summaries in HL7® FHIR®© in an Australian context. AU PS is based on [IPS](https://hl7.org/fhir/uv/ips/en/) and [AU Core](https://hl7.org.au/fhir/core//index.html), setting the minimum conformance expectations for implementing support for AU PS documents in systems.
 
