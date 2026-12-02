@@ -379,7 +379,7 @@
         <key value="au-ps-dr-01"/>
         <severity value="error"/>
         <human value="An Observation referenced by DiagnosticReport.result with a category of imaging shall be compliant with Observation Results - Radiology (IPS) profile"/>
-        <expression value="resolve().ofType(Observation).where(category.coding.where(system = 'http://terminology.hl7.org/CodeSystem/observation-category' and code = 'imaging').exists()).all(conformsTo('http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-radiology-uv-ips'))"/>
+        <expression value="resolve().where(category.coding.where(system = 'http://terminology.hl7.org/CodeSystem/observation-category' and code = 'imaging').exists()).all(conformsTo('http://hl7.org/fhir/uv/ips/StructureDefinition/Observation-results-radiology-uv-ips'))"/>
         <source value="http://hl7.org.au/fhir/ps/StructureDefinition/au-ps-diagnosticreport"/>
       </constraint>
       <mustSupport value="true"/>
