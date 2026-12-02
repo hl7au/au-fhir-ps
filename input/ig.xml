@@ -416,5 +416,9 @@
   			<code value="ips-comparison"/>
   			<value value="current"/>
 		</parameter>
+		<parameter>
+			<code value="version-comparison-master"/>
+			<value value="1.0.0"/>
+		</parameter>
 	</definition>
 </ImplementationGuide>
