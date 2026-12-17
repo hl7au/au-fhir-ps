@@ -9,6 +9,11 @@ input-cache/
 /node_modules
 /terms
 
+# Shell and batch scripts
+#####################
+*.sh
+*.bat
+
 # Windows generated files #
 ###########################
 Thumbs.db
